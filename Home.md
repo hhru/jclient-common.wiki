@@ -1,1 +1,3 @@
-Welcome to the jclient-common wiki!
+[[Disclaimer]]
+
+[[How to release a new version]]
