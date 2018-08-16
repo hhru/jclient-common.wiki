@@ -19,4 +19,6 @@ mvn release:perform
 git checkout master && git pull --ff-only
 
 git merge release-candidate
+
+git push
 ```
