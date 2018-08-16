@@ -2,7 +2,6 @@
 
 ```bash
 git checkout release-candidate && git pull --ff-only
-
 git merge --no-ff origin/<JIRA-ID>
 ```
 
@@ -10,15 +9,12 @@ git merge --no-ff origin/<JIRA-ID>
 
 ```bash
 mvn release:prepare
-
 mvn release:perform
 ```
 3. Merge `release-candidate` branch into master:
 
 ```bash
 git checkout master && git pull --ff-only
-
 git merge release-candidate
-
-git push
+git push origin master
 ```
