@@ -3,7 +3,7 @@
 ```bash
 git checkout release-candidate && git pull --ff-only
 
-git merge origin/<JIRA-ID>
+git merge --no-ff origin/<JIRA-ID>
 ```
 
 2. Prepare and release the build:
